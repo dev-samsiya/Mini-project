@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LinkedIn Login</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+        background:#f3f2ef;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+    }
+
+    .login-box{
+        background:#ffffff;
+        width:380px;
+        padding:30px;
+        border-radius:8px;
+        box-shadow:0 4px 12px rgba(0,0,0,0.15);
+    }
+
+    .logo{
+        font-size:32px;
+        font-weight:bold;
+        color:#0a66c2;
+        margin-bottom:10px;
+    }
+
+    .heading{
+        font-size:22px;
+        font-weight:600;
+        margin-bottom:6px;
+    }
+
+    .sub-text{
+        font-size:14px;
+        color:#666;
+        margin-bottom:20px;
+    }
+
+    input{
+        width:100%;
+        padding:12px;
+        margin-bottom:12px;
+        border:1px solid #ccc;
+        border-radius:4px;
+        font-size:14px;
+    }
+
+    input:focus{
+        outline:none;
+        border-color:#0a66c2;
+    }
+
+    .forgot{
+        display:block;
+        margin-bottom:18px;
+        font-size:14px;
+        color:#0a66c2;
+        text-decoration:none;
+        font-weight:600;
+    }
+
+    .btn{
+        width:100%;
+        padding:12px;
+        background:#0a66c2;
+        color:white;
+        border:none;
+        border-radius:25px;
+        font-size:16px;
+        font-weight:600;
+        cursor:pointer;
+    }
+
+    .btn:hover{
+        background:#004182;
+    }
+
+    .divider{
+        text-align:center;
+        margin:20px 0;
+        color:#888;
+        font-size:14px;
+    }
+
+    .google-btn{
+        width:100%;
+        padding:12px;
+        border:1px solid #777;
+        background:white;
+        border-radius:25px;
+        font-size:15px;
+        font-weight:600;
+        cursor:pointer;
+    }
+
+    .footer{
+        text-align:center;
+        margin-top:18px;
+        font-size:14px;
+    }
+
+    .footer a{
+        color:#0a66c2;
+        font-weight:600;
+        text-decoration:none;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+    <div class="logo">Linked<span style="color:#000">in</span></div>
+
+    <div class="heading">Sign in</div>
+    <div class="sub-text">Stay updated on your professional world</div>
+
+    <input type="text" placeholder="Email or Phone">
+    <input type="password" placeholder="Password">
+
+    <a href="#" class="forgot">Forgot password?</a>
+
+    <button class="btn">Sign in</button>
+
+    <div class="divider">or</div>
+
+    <button class="google-btn">Sign in with Google</button>
+
+    <div class="footer">
+        New to LinkedIn? <a href="#">Join now</a>
+    </div>
+</div>
+
+</body>
+</html>
